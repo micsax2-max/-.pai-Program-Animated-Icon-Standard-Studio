@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pai-standard.org/schemas/pai.manifest.v1.schema.json",
+  "title": "PAI Manifest v1",
+  "type": "object",
+  "required": ["schema", "width", "height", "fps", "loop"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "pai.manifest.v1"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128
+    },
+    "author": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128
+    },
+    "width": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 1024
+    },
+    "height": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 1024
+    },
+    "fps": {
+      "type": "number",
+      "minimum": 1.0,
+      "maximum": 60.0
+    },
+    "loop": {
+      "type": "object",
+      "required": ["mode"],
+      "additionalProperties": false,
+      "properties": {
+        "mode": {
+          "type": "string",
+          "enum": ["loop", "ping-pong", "once"]
+        },
+        "repeat": {
+          "type": "integer",
+          "minimum": 0,
+          "default": 0
+        },
+        "crossfade_frames": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 120,
+          "default": 0
+        }
+      }
+    },
+    "playback": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "trigger": {
+          "type": "string",
+          "enum": ["always", "hover", "focus", "hover-or-focus"],
+          "default": "always"
+        },
+        "pause_when_hidden": {
+          "type": "boolean",
+          "default": true
+        },
+        "pause_when_unfocused": {
+          "type": "boolean",
+          "default": false
+        },
+        "max_dpr": {
+          "type": "number",
+          "minimum": 1.0,
+          "maximum": 4.0,
+          "default": 2.0
+        }
+      }
+    },
+    "states": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["start_frame", "end_frame"],
+        "additionalProperties": false,
+        "properties": {
+          "start_frame": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "end_frame": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "fps": {
+            "type": "number",
+            "minimum": 1.0,
+            "maximum": 60.0
+          }
+        }
+      }
+    }
+  }
+}

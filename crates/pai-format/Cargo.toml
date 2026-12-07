@@ -1,0 +1,12 @@
+[package]
+name = "pai-format"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Core encoder, decoder, validator, and playback engine for Program Animated Icon (.pai) v1"
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+image = { workspace = true }

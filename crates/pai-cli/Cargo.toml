@@ -1,0 +1,17 @@
+[package]
+name = "pai-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Creator, inspector, validator, and dock test-harness CLI for .pai animated icons"
+
+[[bin]]
+name = "pai"
+path = "src/main.rs"
+
+[dependencies]
+pai-format = { path = "../pai-format" }
+clap = { workspace = true }
+image = { workspace = true }
+serde_json = { workspace = true }
+base64 = { workspace = true }
