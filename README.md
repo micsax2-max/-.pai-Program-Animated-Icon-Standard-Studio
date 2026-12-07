@@ -9,6 +9,11 @@
 
 ---
 
+<p align="center">
+  <img src="https://github.com/micsax2-max/-.pai-Program-Animated-Icon-Standard-Studio/blob/main/PAI-File." alt="App Demo" width="687" />
+</p>
+
+
 ## Why `.pai`?
 
 Desktop icons have been static squares for over 40 years. Instead of a motionless badge, a **Program Animated Icon (`.pai`)** uses subtle, purposeful motion to show what an app actually does at a glance — a camera aperture and audio waveform for a video editor, a gliding Bézier stylus for a graphic editor, typing lines for a word processor, or interlocking cog wheels for system settings.
