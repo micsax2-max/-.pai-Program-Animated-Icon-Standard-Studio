@@ -9,10 +9,9 @@
 
 ---
 
-<p align="center">
-  <img src="https://github.com/micsax2-max/-.pai-Program-Animated-Icon-Standard-Studio/blob/main/PAI-File." alt="App Demo" width="687" />
-</p>
 
+
+![App Demo](https://github.com/micsax2-max/-.pai-Program-Animated-Icon-Standard-Studio/blob/main/PAI-File.gif)
 
 ## Why `.pai`?
 
